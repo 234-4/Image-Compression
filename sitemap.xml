@@ -1,72 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<url>
-  <loc>https://www.imgcompressor.shop/</loc>
-  <lastmod>2026-10-06</lastmod>
-  <priority>1.00</priority>
-</url>
-      <url>
-    <loc>https://www.imgcompressor.shop/blog/how-to-reduce-image-size-in-pixels-and-kb.html</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-      <url>
-    <loc>https://www.imgcompressor.shop/blog/compress-transparent-png.html</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-      <url>
-    <loc>https://www.imgcompressor.shop/blog/compress-multiple-images-at-once.html</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-      <url>
-    <loc>https://www.imgcompressor.shop/blog/free-up-phone-storage-photos.html</loc>
-    <lastmod>2026-10-29</lastmod>
-  </url>
-      <url>
-    <loc>https://www.imgcompressor.shop/blog/how-to-make-photos-smaller-in-mb.html</loc>
-    <lastmod>2026-10-28</lastmod>
-  </url>
-      <url>
-    <loc>https://www.imgcompressor.shop/blog/ideal-image-size-for-website.html</loc>
-    <lastmod>2026-10-28</lastmod>
-  </url>
-      <url>
-    <loc>https://www.imgcompressor.shop/blog/photos-too-large-to-email.html</loc>
-    <lastmod>2026-10-27</lastmod>
- </url>
-  
- <url>
-    <loc>https://www.imgcompressor.shop/blog/heic-to-jpg-iphone-photos.html</loc>
-    <lastmod>2026-10-27</lastmod>
- </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Core pages -->
   <url>
-    <loc>https://www.imgcompressor.shop/blog/jpg-vs-png-vs-webp.html</loc>
-    <lastmod>2026-10-27</lastmod>
+    <loc>https://www.imgcompressor.shop/</loc>
+    <lastmod>2026-10-06</lastmod>
   </url>
   <url>
-    <loc>https://www.imgcompressor.shop/blog/how-to-reduce-image-size-for-online-forms.html</loc>
-    <lastmod>2026-10-27</lastmod>
-  </url>
-      <url>
-    <loc>https://www.imgcompressor.shop/blog/are-online-image-compressors-safe.html</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-<url>
-  <loc>https://www.imgcompressor.shop/blog/why-is-my-photo-blurry-after-compressing.html</loc>
-  <lastmod>2026-10-25</lastmod>
-</url>
-      <url>
     <loc>https://www.imgcompressor.shop/bulk-image-compressor.html</loc>
     <lastmod>2026-10-27</lastmod>
   </url>
-      <url>
-    <loc>https://www.imgcompressor.shop/compress-image-to-150kb.html</loc>
-    <lastmod>2026-10-27</lastmod>
-  </url>
-      <url>
+
+  <!-- Size-specific tool pages -->
+  <url>
     <loc>https://www.imgcompressor.shop/compress-image-to-20kb.html</loc>
     <lastmod>2026-10-27</lastmod>
   </url>
@@ -74,7 +20,7 @@
     <loc>https://www.imgcompressor.shop/compress-image-to-30kb.html</loc>
     <lastmod>2026-10-27</lastmod>
   </url>
- <url>
+  <url>
     <loc>https://www.imgcompressor.shop/compress-image-to-50kb.html</loc>
     <lastmod>2026-10-06</lastmod>
   </url>
@@ -83,33 +29,92 @@
     <lastmod>2026-10-06</lastmod>
   </url>
   <url>
+    <loc>https://www.imgcompressor.shop/compress-image-to-150kb.html</loc>
+    <lastmod>2026-10-27</lastmod>
+  </url>
+  <url>
     <loc>https://www.imgcompressor.shop/compress-image-to-200kb.html</loc>
     <lastmod>2026-10-06</lastmod>
   </url>
-<url>
-  <loc>https://www.imgcompressor.shop/about.html</loc>
-  <lastmod>2026-02-19T21:04:06+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.imgcompressor.shop/blog/how-image-compression-improves-seo.html</loc>
-  <lastmod>2026-02-19T21:04:06+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.imgcompressor.shop/contact.html</loc>
-  <lastmod>2026-02-19T21:04:06+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.imgcompressor.shop/privacy.html</loc>
-  <lastmod>2026-02-19T21:04:06+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.imgcompressor.shop/terms.html</loc>
-  <lastmod>2026-11-17</lastmod>
-</url>
+
+  <!-- Blog -->
+  <!-- ADDED: blog index. Add a real lastmod (date of newest post). -->
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/</loc>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/how-to-reduce-image-size-in-pixels-and-kb.html</loc>
+    <lastmod>2026-11-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/compress-transparent-png.html</loc>
+    <lastmod>2026-11-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/compress-multiple-images-at-once.html</loc>
+    <lastmod>2026-11-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/free-up-phone-storage-photos.html</loc>
+    <lastmod>2026-10-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/how-to-make-photos-smaller-in-mb.html</loc>
+    <lastmod>2026-10-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/ideal-image-size-for-website.html</loc>
+    <lastmod>2026-10-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/photos-too-large-to-email.html</loc>
+    <lastmod>2026-10-27</lastmod>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/heic-to-jpg-iphone-photos.html</loc>
+    <lastmod>2026-10-27</lastmod>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/jpg-vs-png-vs-webp.html</loc>
+    <lastmod>2026-10-27</lastmod>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/how-to-reduce-image-size-for-online-forms.html</loc>
+    <lastmod>2026-10-27</lastmod>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/are-online-image-compressors-safe.html</loc>
+    <lastmod>2026-10-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/why-is-my-photo-blurry-after-compressing.html</loc>
+    <lastmod>2026-10-25</lastmod>
+  </url>
+  <!-- ADDED: linked from homepage but missing from old sitemap. Add real lastmod dates. -->
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/jpg-image-compressor-guide.html</loc>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/reduce-logo-file-size.html</loc>
+  </url>
+  <!-- lastmod removed: old value was an identical auto-generated timestamp. Add the real edit date. -->
+  <url>
+    <loc>https://www.imgcompressor.shop/blog/how-image-compression-improves-seo.html</loc>
+  </url>
+
+  <!-- Company pages (lastmod removed, same reason as above) -->
+  <url>
+    <loc>https://www.imgcompressor.shop/about.html</loc>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/contact.html</loc>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://www.imgcompressor.shop/terms.html</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
 
 </urlset>
-
