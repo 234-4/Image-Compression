@@ -109,9 +109,6 @@ window.addEventListener('DOMContentLoaded', function() {
     color: #333;
     /* Essential styles only */
   }
-  .hero-section {
-    /* Critical styles */
-  } 
 
         .faq-section {
   max-width: 800px;
@@ -303,6 +300,9 @@ body > header.site-header .nav-toggle { display:none; }
   cursor: pointer;
 }
 #resetBtn:hover { background: #f1f8f1; }
+        @media (max-width: 600px) {
+  .seo-article h2 { font-size: 20px; }
+}
 
   .guides-groups { display: grid; gap: 22px 32px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin: 18px 0 8px; }
   .guides-groups h3 { margin: 0 0 8px; font-size: 1.05rem; color: #111; }
