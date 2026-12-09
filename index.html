@@ -22,7 +22,7 @@
 <meta property="og:site_name" content="ImgCompressor.shop">
 <meta property="og:title" content="Free Image Compressor – JPG, PNG &amp; WebP | ImgCompressor.shop">
 <meta property="og:description" content="Reduce JPG, PNG and WebP size with minimal visible quality loss. Runs in your browser; your images never leave your device.">
-<meta property="og:image" content="https://www.imgcompressor.shop/preview.jpg"><!-- use a 1200x630 image -->
+<meta property="og:image" content="https://www.imgcompressor.shop/preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Free Image Compressor – JPG, PNG &amp; WebP | ImgCompressor.shop">
 <meta name="twitter:description" content="Compress images in your browser. Free, fast and private.">
@@ -735,6 +735,7 @@ body > header.site-header .nav-toggle { display:none; }
     <li><a href="/compress-image-to-150kb.html">Compress image to 150KB</a></li>
     <li><a href="/compress-image-to-200kb.html">Compress image to 200KB</a></li>
   </ul>
+ </nav>
 </section>
 </main>
 
@@ -813,10 +814,10 @@ body > header.site-header .nav-toggle { display:none; }
 
   </div>
 </footer>
-    <script src="/pako.min.js"></script>
-<script src="/UPNG.js"></script>
-<script src="/script.js"></script>
-    <script src="/tool-reset.js"></script>
+   <script defer src="/pako.min.js"></script>
+<script defer src="/UPNG.js"></script>
+<script defer src="/script.js"></script>
+<script defer src="/tool-reset.js"></script>
 <script>
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('/service-worker.js').catch(function () {});
