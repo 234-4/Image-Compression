@@ -262,33 +262,6 @@
     outputContainer.style.display = 'block';
   }
 
-  // ---- Language switcher (UI strings only) ----
-  const translations = {
-    es: { title: 'Compresor de imágenes online gratis', description: 'Reduce el tamaño de tu imagen al instante manteniendo la calidad.', btn: 'Comprimir imagen' },
-    fr: { title: "Compresseur d'images en ligne gratuit", description: 'Réduisez la taille de votre image instantanément tout en conservant la qualité.', btn: "Compresser l'image" },
-    de: { title: 'Kostenloser Online-Bildkomprimierer', description: 'Reduzieren Sie sofort die Größe Ihres Bildes bei gleichbleibender Qualität.', btn: 'Bild komprimieren' },
-    ar: { title: 'أداة ضغط الصور المجانية عبر الإنترنت', description: 'قلل حجم صورتك فوراً مع الحفاظ على الجودة.', btn: 'ضغط الصورة' },
-    ur: { title: 'مفت آن لائن امیج کمپریسر', description: 'اپنی تصویر کا سائز فوراً کم کریں اور معیار برقرار رکھیں۔', btn: 'تصویر کمپریس کریں' }
-  };
-  const langSelect = $('languageSelector');
-  const els = { title: $('title'), description: $('description'), btn: compressBtn };
-  const defaults = {};
-  for (const k in els) if (els[k]) defaults[k] = els[k].textContent;
-
-  function setLanguage() {
-    const lang = langSelect.value;
-    const t = translations[lang] || defaults;
-    for (const k in els) if (els[k] && t[k]) els[k].textContent = t[k];
-    document.documentElement.lang = lang;
-    document.documentElement.dir = (lang === 'ar' || lang === 'ur') ? 'rtl' : 'ltr';
-    try { localStorage.setItem('preferredLang', lang); } catch (e) {}
-  }
-  langSelect.addEventListener('change', setLanguage);
-  try {
-    const saved = localStorage.getItem('preferredLang');
-    if (saved && saved !== 'en' && translations[saved]) { langSelect.value = saved; setLanguage(); }
-  } catch (e) {}
-
   // ---- Mobile nav ----
   const navToggle = document.querySelector('.nav-toggle');
   const navMenu = document.querySelector('nav ul');

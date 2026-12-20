@@ -1,6 +1,4 @@
 User-agent: *
-Disallow: /admin/
-Disallow: /temp/
-Disallow: /test/
+Allow: /
 
 Sitemap: https://www.imgcompressor.shop/sitemap.xml

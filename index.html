@@ -92,13 +92,38 @@ window.addEventListener('DOMContentLoaded', function() {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "What is ImgCompressor.shop?", "acceptedAnswer": { "@type": "Answer", "text": "A free online tool that reduces image file size with minimal visible loss in quality." } },
-    { "@type": "Question", "name": "Is it free to use?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. No registration, login or payment is required." } },
-    { "@type": "Question", "name": "Which image formats are supported?", "acceptedAnswer": { "@type": "Answer", "text": "JPG, JPEG, PNG and WebP." } },
-    { "@type": "Question", "name": "Does compression reduce quality?", "acceptedAnswer": { "@type": "Answer", "text": "Compression is lossy, so some detail is removed. At 70–85% quality the difference is usually hard to see. Lower the slider only if you need the smallest file." } },
-    { "@type": "Question", "name": "Are my images safe?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Compression happens in your browser, so your images are never uploaded to a server." } },
-    { "@type": "Question", "name": "Do I need to install anything?", "acceptedAnswer": { "@type": "Answer", "text": "No. It works directly in your browser." } },
-    { "@type": "Question", "name": "Why should I compress images?", "acceptedAnswer": { "@type": "Answer", "text": "Smaller images load faster, save storage and help website performance and SEO." } }
+    {
+      "@type": "Question",
+      "name": "Is it free to use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. No registration, login or payment is required."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which image formats are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "JPG, JPEG, PNG and WebP."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does compression reduce quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compression is lossy, so some detail is removed. At 70–85% quality the difference is usually hard to see. Lower the slider only if you need the smallest file."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my images safe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Compression happens in your browser, so your images are never uploaded to a server."
+      }
+    }
   ]
 }
 </script>
@@ -447,12 +472,12 @@ body > header.site-header .nav-toggle { display:none; }
         <p>A small size reduction with almost no visible change. Best for photos you want to keep sharp.</p>
       </div>
       <div class="how-quality__item how-quality__item--best">
-        <span class="how-quality__range">60–79%</span>
+        <span class="how-quality__range">70–79%</span>
         <span class="how-quality__label">Balanced (recommended)</span>
         <p>A good mix of smaller size and quality. A sensible choice for websites, email and social media.</p>
       </div>
       <div class="how-quality__item">
-        <span class="how-quality__range">Below 60%</span>
+        <span class="how-quality__range">Below 70%</span>
         <span class="how-quality__label">Smallest file</span>
         <p>The biggest reduction, with noticeable quality loss. Use it only when you need a very small file.</p>
       </div>
@@ -472,46 +497,27 @@ body > header.site-header .nav-toggle { display:none; }
   <p>Practical guides on making images smaller, choosing the right format and fixing common upload problems.</p>
  
   <div class="guides-groups">
- 
+
     <div>
-      <h3>Forms, email and size limits</h3>
+      <h3>Size limits and sharing</h3>
       <ul>
         <li><a href="/blog/how-to-reduce-image-size-for-online-forms.html">How to Reduce Image Size for Online Forms (50KB, 100KB, 200KB)</a></li>
         <li><a href="/blog/photos-too-large-to-email.html">Why Are My Photos Too Large to Email?</a></li>
-        <li><a href="/blog/how-to-make-photos-smaller-in-mb.html">How to Make Photos Smaller in MB</a></li>
+        <li><a href="/blog/heic-to-jpg-iphone-photos.html">HEIC to JPG: Fix “File Format Not Supported” on iPhone</a></li>
       </ul>
     </div>
- 
+
     <div>
       <h3>Formats and quality</h3>
       <ul>
         <li><a href="/blog/jpg-vs-png-vs-webp.html">JPG vs PNG vs WebP: Which Image Format Should You Use?</a></li>
-        <li><a href="/blog/jpg-image-compressor-guide.html">JPG Image Compressor: How to Compress JPG Files Online</a></li>
         <li><a href="/blog/compress-transparent-png.html">How to Compress a Transparent PNG</a></li>
         <li><a href="/blog/why-is-my-photo-blurry-after-compressing.html">Why Does My Photo Look Blurry After Compressing?</a></li>
       </ul>
     </div>
- 
-    <div>
-      <h3>Phone photos</h3>
-      <ul>
-        <li><a href="/blog/heic-to-jpg-iphone-photos.html">HEIC to JPG: Fix “File Format Not Supported” on iPhone</a></li>
-        <li><a href="/blog/free-up-phone-storage-photos.html">How to Make Phone Photos Smaller and Free Up Storage</a></li>
-      </ul>
-    </div>
- 
-    <div>
-      <h3>Websites, SEO and privacy</h3>
-      <ul>
-        <li><a href="/blog/how-image-compression-improves-seo.html">How Image Compression Helps Page Speed and SEO</a></li>
-        <li><a href="/blog/ideal-image-size-for-website.html">What Is the Ideal Image Size for a Website?</a></li>
-        <li><a href="/blog/reduce-logo-file-size.html">How to Reduce Logo File Size Without Losing Transparency</a></li>
-        <li><a href="/blog/are-online-image-compressors-safe.html">Are Online Image Compressors Safe?</a></li>
-      </ul>
-    </div>
- 
+
   </div>
- 
+
   <a href="/blog/" class="read-more">View All Guides →</a>
 </section>
  
@@ -519,63 +525,19 @@ body > header.site-header .nav-toggle { display:none; }
     <article>
       <h2>How to Compress the Size of a Picture Without Losing Quality</h2>
       <p>Large image files slow websites down, use storage and make sharing harder. Compressing a picture reduces its file size while keeping it sharp enough for its purpose, whether you are a designer, blogger, shop owner or everyday user.</p>
- 
-      <h3>What Is Image Compression?</h3>
-      <p>Image compression reduces file size by removing unnecessary data.</p>
-      <ul>
-        <li><strong>Lossless:</strong> no quality loss; ideal for logos and graphics.</li>
-        <li><strong>Lossy:</strong> removes some detail for much smaller files; best for photos and web use.</li>
-      </ul>
- 
-      <h3>Why Compress Images?</h3>
-      <ul>
-        <li>Faster page loads and better Core Web Vitals</li>
-        <li>Lower bandwidth and hosting costs</li>
-        <li>Easier sharing by email and social media</li>
-        <li>Better experience on mobile devices</li>
-      </ul>
- 
-      <h3>How to Compress an Image Online</h3>
-      <ol>
-        <li>Open this image compressor</li>
-        <li>Choose your JPG, PNG or WebP image</li>
-        <li>Pick a quality level</li>
-        <li>Download the compressed file</li>
-      </ol>
- 
-      <h3>How to Compress Images in Photoshop</h3>
-      <p>Open the image, choose <strong>File → Export → Save for Web</strong>, select JPG or PNG, set quality to 60–80% and save.</p>
- 
-      <h3>How to Compress Images on Windows</h3>
-      <p>Open the image in Paint, choose <strong>Resize</strong>, reduce the dimensions slightly and save. Smaller dimensions mean a smaller file.</p>
- 
-      <h3>How to Compress Images on Android and iPhone</h3>
-      <p>Use a gallery app's resize option, install a compressor app, or use an online tool in your mobile browser.</p>
- 
+
       <h3>Best Image Formats for Small File Size</h3>
       <ul>
         <li><strong>JPG:</strong> best for photographs</li>
         <li><strong>PNG:</strong> best for logos and transparent images</li>
         <li><strong>WebP:</strong> usually the smallest option for websites</li>
       </ul>
- 
-      <h3>Tips for Compressing Without Visible Loss</h3>
-      <ul>
-        <li>Resize images to their actual display size first</li>
-        <li>Keep quality between 70% and 85%</li>
-        <li>Use WebP for websites</li>
-        <li>Compress before uploading to your site</li>
-      </ul>
- 
-      <h3>Image Compression for Designers and Online Stores</h3>
-      <p>Compressed product and portfolio images load faster, which improves browsing experience and can help conversions while cutting hosting costs.</p>
+      <p>For the smallest result, resize an image to its actual display size first, then compress it. See our guide to <a href="/blog/jpg-vs-png-vs-webp.html">JPG vs PNG vs WebP</a> for more.</p>
     </article>
   </section>
  
   <section class="faq-section">
     <h2 class="faq-title">Frequently Asked Questions</h2>
-    <div class="faq-item"><button class="faq-question" type="button">What is ImgCompressor.shop?<span class="faq-icon">+</span></button>
-      <div class="faq-answer"><p>A free online tool that reduces image file size with minimal visible loss in quality.</p></div></div>
     <div class="faq-item"><button class="faq-question" type="button">Is it free to use?<span class="faq-icon">+</span></button>
       <div class="faq-answer"><p>Yes. No registration, login or payment is required.</p></div></div>
     <div class="faq-item"><button class="faq-question" type="button">Which image formats are supported?<span class="faq-icon">+</span></button>
@@ -584,26 +546,8 @@ body > header.site-header .nav-toggle { display:none; }
       <div class="faq-answer"><p>Compression is lossy, so some detail is removed. At 70–85% quality the difference is usually hard to see. Lower the slider only if you need the smallest file.</p></div></div>
     <div class="faq-item"><button class="faq-question" type="button">Are my images safe?<span class="faq-icon">+</span></button>
       <div class="faq-answer"><p>Yes. Compression happens in your browser, so your images are never uploaded to a server.</p></div></div>
-    <div class="faq-item"><button class="faq-question" type="button">Do I need to install anything?<span class="faq-icon">+</span></button>
-      <div class="faq-answer"><p>No. It works directly in your browser.</p></div></div>
-    <div class="faq-item"><button class="faq-question" type="button">Why should I compress images?<span class="faq-icon">+</span></button>
-      <div class="faq-answer"><p>Smaller images load faster, save storage and help website performance and SEO.</p></div></div>
   </section>
 
-<section class="home-blog">
-  <h2>Popular Tools</h2>
- <nav aria-label="Popular tools">
-  <ul class="popular-tools">
-    <li><a href="/bulk-image-compressor.html">Bulk image compressor</a></li>
-    <li><a href="/compress-image-to-20kb.html">Compress image to 20KB</a></li>
-    <li><a href="/compress-image-to-30kb.html">Compress image to 30KB</a></li>
-    <li><a href="/compress-image-to-50kb.html">Compress image to 50KB</a></li>
-    <li><a href="/compress-image-to-100kb.html">Compress image to 100KB</a></li>
-    <li><a href="/compress-image-to-150kb.html">Compress image to 150KB</a></li>
-    <li><a href="/compress-image-to-200kb.html">Compress image to 200KB</a></li>
-  </ul>
- </nav>
-</section>
 </main>
 
 <footer class="site-footer">
@@ -617,10 +561,6 @@ body > header.site-header .nav-toggle { display:none; }
           <img src="/logo.webp" alt="ImgCompressor.shop – Free Online Image Compressor" width="137" height="60" loading="lazy">
         </a>
         <p class="footer-tagline">Free online tools for image compression and optimization.</p>
-        <p class="footer-ph-text">Check it out on Product Hunt</p>
-        <a href="https://www.producthunt.com/products/imgcompressor-shop?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-imgcompressor-shop" target="_blank" rel="noopener noreferrer">
-          <img alt="ImgCompressor.shop on Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1129953&amp;theme=light&amp;t=1776869780535">
-        </a>
       </div>
 
       <!-- Tools -->
@@ -666,17 +606,6 @@ body > header.site-header .nav-toggle { display:none; }
     <!-- Bottom bar -->
     <div class="footer-bottom">
       <p class="footer-copy">© 2026 ImgCompressor.shop</p>
-      <div class="footer-language">
-        <label for="languageSelector">Language:</label>
-        <select id="languageSelector">
-          <option value="en">English</option>
-          <option value="es">Español</option>
-          <option value="fr">Français</option>
-          <option value="de">Deutsch</option>
-          <option value="ar">العربية</option>
-          <option value="ur">اردو</option>
-        </select>
-      </div>
     </div>
 
   </div>
@@ -685,10 +614,5 @@ body > header.site-header .nav-toggle { display:none; }
 <script defer src="/UPNG.js"></script>
 <script defer src="/script.js"></script>
 <script defer src="/tool-reset.js"></script>
-<script>
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('/service-worker.js').catch(function () {});
-}
-</script>
 </body>
 </html>
