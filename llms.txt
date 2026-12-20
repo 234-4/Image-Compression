@@ -1,33 +1,41 @@
-# Image Compressor
+# ImgCompressor.shop
 
-> Compress JPG, PNG, and WebP images online for free without losing quality.
+> Free online image compressor for JPG, PNG and WebP. Compression runs entirely in the visitor's browser, so images are never uploaded to a server. No registration is required.
 
-Image Compressor is a free online tool designed to help users reduce the file size of their images (JPG, PNG, WebP) without compromising visual quality. It is targeted at individuals and businesses looking to optimize their web assets for faster loading times, improved SEO, and reduced storage costs.
+ImgCompressor.shop reduces image file size using lossy compression with a quality slider, optional resizing, and a "compress to a target size" mode (20KB to 200KB) for upload limits on forms and websites. The original format is kept: JPG stays JPG, PNG stays PNG (transparency preserved) and WebP stays WebP. If a file is already smaller than the target, the original is returned unchanged.
 
-The core value proposition lies in its ability to provide efficient and lossless image compression through a user-friendly interface. Key use cases include preparing images for websites, social media, email attachments, or any situation where file size is a concern. The tool prioritizes speed, security, and SEO-friendliness, making it a valuable resource for webmasters, designers, and content creators.
+## Tools
 
-When interacting with this service, LLMs should understand that it offers a straightforward, no-cost solution for image optimization. The website also features a blog with articles related to image compression and its benefits, particularly for SEO. The 'About' and 'Contact' pages provide general information and ways to get in touch, while 'Privacy' outlines data handling practices.
+- [Free Image Compressor – JPG, PNG & WebP](https://www.imgcompressor.shop/): Free online image compressor for JPG, PNG and WebP. Reduce file sizes with minimal quality loss. Compress images in your browser—no uploads needed.
+- [Bulk Image Compressor – Compress Multiple Images at Once](https://www.imgcompressor.shop/bulk-image-compressor.html): Compress up to 20 JPG, PNG and WebP images at once, free. Runs in your browser, so your photos are never uploaded. Download them one by one or as a ZIP.
+- [Compress Image to 20KB Online – Free JPG, PNG & WebP Tool](https://www.imgcompressor.shop/compress-image-to-20kb.html): Compress an image to 20KB or less, free. Works with JPG, PNG and WebP, runs in your browser and never uploads your photo. Tips for hitting very small limits.
+- [Compress Image to 30KB Online – Free JPG, PNG & WebP Tool](https://www.imgcompressor.shop/compress-image-to-30kb.html): Compress an image to 30KB or less, free. Works with JPG, PNG and WebP, runs in your browser and never uploads your photo. Ideal for small photo and signature fields.
+- [Compress Image to 50KB Online – Free JPG, PNG & WebP Tool](https://www.imgcompressor.shop/compress-image-to-50kb.html): Compress an image to 50KB or less, free. Works with JPG, PNG and WebP, runs in your browser and never uploads your photo.
+- [Compress Image to 100KB Online – Free JPG, PNG & WebP Tool](https://www.imgcompressor.shop/compress-image-to-100kb.html): Compress an image to 100KB or less, free. Works with JPG, PNG and WebP, runs in your browser and never uploads your photo.
+- [Compress Image to 150KB Online – Free JPG, PNG & WebP Tool](https://www.imgcompressor.shop/compress-image-to-150kb.html): Compress an image to 150KB or less, free. Works with JPG, PNG and WebP, runs in your browser and never uploads your photo. A good size for web images and document uploads.
+- [Compress Image to 200KB Online – Free JPG, PNG & WebP Tool](https://www.imgcompressor.shop/compress-image-to-200kb.html): Compress an image to 200KB or less, free. Works with JPG, PNG and WebP, runs in your browser and never uploads your photo.
 
-## Free Tools
+## Guides
 
-- [Free Image Compressor Tool Online, compressed JPG, PNG & WebP](https://www.imgcompressor.shop/): Compress JPG, PNG, and WebP images online for free without quality loss.
+- [Are Online Image Compressors Safe? Browser-Based vs Upload](https://www.imgcompressor.shop/blog/are-online-image-compressors-safe.html): Are online image compressors safe? Learn how upload-based and browser-based tools differ, how to check where your photos go, and how to protect private images.
+- [Compress Multiple Images at Once: Free Bulk Guide](https://www.imgcompressor.shop/blog/compress-multiple-images-at-once.html): Learn how to compress multiple images at once in your browser. Add up to 20 JPG, PNG or WebP files, pick one quality setting and download them as a ZIP.
+- [Compress Transparent PNG Without Losing Transparency](https://www.imgcompressor.shop/blog/compress-transparent-png.html): Learn how to compress a transparent PNG and keep the see-through background. Compare WebP, PNG optimization and SVG, and avoid the mistakes that add a white box.
+- [How to Make Phone Photos Smaller and Free Up Storage](https://www.imgcompressor.shop/blog/free-up-phone-storage-photos.html): Phone storage full? Learn how to find what's using space, delete clutter, back up safely, change camera settings and shrink the photos you keep.
+- [HEIC to JPG: Fix 'File Format Not Supported' on iPhone Photos](https://www.imgcompressor.shop/blog/heic-to-jpg-iphone-photos.html): iPhone photo won't upload? Learn what HEIC is, how to switch your camera to JPG, convert photos you already have, and compress them to fit any form or email.
+- [How Image Compression Helps Page Speed and SEO](https://www.imgcompressor.shop/blog/how-image-compression-improves-seo.html): Learn how compressing images can improve page load speed and Core Web Vitals, how to choose between JPG, PNG and WebP, and how to compress without visible quality loss.
+- [How to Make Photos Smaller in MB: 5 Easy Ways](https://www.imgcompressor.shop/blog/how-to-make-photos-smaller-in-mb.html): Learn how to make photos smaller in MB with five easy methods: compress online, resize, change format, crop, or use your phone's share options.
+- [Reduce Image Size for Online Forms: 50KB, 100KB, 200KB Guide](https://www.imgcompressor.shop/blog/how-to-reduce-image-size-for-online-forms.html): Photo rejected by an online form? Learn how to compress an image to 50KB, 100KB or 200KB, avoid the JPG trap, and fix the common reasons uploads fail.
+- [How to Reduce Image Size in Pixels and KB (Phone, PC, Online)](https://www.imgcompressor.shop/blog/how-to-reduce-image-size-in-pixels-and-kb.html): Learn the difference between pixel size and file size, how to resize a photo in pixels, shrink it in KB, and do both on a Google Pixel phone or online.
+- [Ideal Image Size for a Website: KB, Dimensions and Formats](https://www.imgcompressor.shop/blog/ideal-image-size-for-website.html): What is a good image size for a website? Learn target dimensions and file sizes for hero images, blog photos and thumbnails, plus a simple workflow to speed up your pages.
+- [JPG Image Compressor: How to Compress JPG Files Online](https://www.imgcompressor.shop/blog/jpg-image-compressor-guide.html): Use a free JPG image compressor to make photos smaller without a visible drop in quality. Learn the best quality setting, how to hit an exact size, and what to avoid.
+- [JPG vs PNG vs WebP: Which Image Format Should You Use?](https://www.imgcompressor.shop/blog/jpg-vs-png-vs-webp.html): JPG, PNG or WebP? Learn the real differences, which format suits photos, logos, screenshots and websites, and the mistakes that bloat or blur your images.
+- [Photos Too Large to Email? 4 Easy Fixes That Work](https://www.imgcompressor.shop/blog/photos-too-large-to-email.html): Email says your photos are too large? Learn why attachments get rejected, how to compress photos before sending, and when to share a link instead.
+- [Reduce Logo File Size: Keep It Sharp and Transparent](https://www.imgcompressor.shop/blog/reduce-logo-file-size.html): Learn how to reduce logo file size and compress a PNG logo while keeping edges sharp and the background transparent. Covers WebP, PNG optimizing and SVG.
+- [Why Does My Photo Look Blurry After Compressing? 6 Fixes](https://www.imgcompressor.shop/blog/why-is-my-photo-blurry-after-compressing.html): Photo looks soft or blocky after compressing? Learn the six most common causes, from quality settings to wrong formats, and how to fix each one.
 
-## Blog Articles
+## About and legal
 
-- [How Image Compression Improves SEO](https://www.imgcompressor.shop/blog/how-image-compression-improves-seo.html): Learn how compressing images can positively impact your website's search engine ranking.
-
-## About
-
-- [About Us](https://www.imgcompressor.shop/about.html): Discover information about the Image Compressor service and its mission.
-
-## Contact
-
-- [Contact Us](https://www.imgcompressor.shop/contact.html): Find out how to get in touch with the Image Compressor support team.
-
-## Legal
-
-- [Privacy Policy](https://www.imgcompressor.shop/privacy.html): Understand how Image Compressor handles your data and privacy.
-
----
-
-This file was generated for www.imgcompressor.shop using the [LLMs.txt Generator Tool](https://llmrefs.com/tools/llms-txt-generator)
+- [About](https://www.imgcompressor.shop/about.html): Learn about ImgCompressor.shop, a free online tool that reduces JPG, PNG and WebP file size in your browser, so your images never leave your device.
+- [Contact](https://www.imgcompressor.shop/contact.html): Contact ImgCompressor.shop for support, feedback or inquiries about our free online image compression tool.
+- [Privacy Policy](https://www.imgcompressor.shop/privacy.html): How ImgCompressor.shop handles your data. Images are compressed in your browser and never uploaded. Learn about analytics, cookies and the contact form.
+- [Terms of Service](https://www.imgcompressor.shop/terms.html): Terms of Service for ImgCompressor.shop, a free online image compressor that works in your browser. Read the rules for using the tool.
