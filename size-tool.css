@@ -1,0 +1,26 @@
+/* Size pages (20KB to 200KB): same look as the bulk compressor and the homepage tool */
+.compressor-section.size-tool{max-width:900px;padding:24px 20px;border-radius:10px;box-shadow:0 0 12px rgba(0,0,0,.06);text-align:left}
+.size-tool h1#title{margin:0 0 8px;font-size:2rem;line-height:1.25;color:#333}
+.size-tool #description{margin:0 0 20px;color:#555;line-height:1.6}
+.size-tool #compressForm{display:block}
+.size-tool .bk-drop{border:2px dashed #b9c8b9;border-radius:10px;padding:22px;text-align:center;background:#f9fbf9;margin-bottom:18px}
+.size-tool .bk-drop.is-drag{border-color:#4CAF50;background:#f1f8f1}
+.size-tool .bk-drop p{margin:8px 0 0;color:#666;font-size:.95rem}
+.size-tool .bk-drop #imageInput{border:0;padding:6px 0;max-width:100%}
+.size-tool .ht-preview-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;margin-bottom:14px}
+.size-tool #previewContainer{margin:0}
+.size-tool .image-specs{margin:0}
+.size-tool .image-specs h2{font-size:1.1rem;margin:0 0 6px}
+.size-tool .specs-grid{grid-template-columns:1fr}
+.size-tool .bk-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-bottom:14px}
+.size-tool .bk-controls label{font-weight:600}
+.size-tool .bk-controls input[type=number]{width:150px;padding:8px;font:inherit;border:1px solid #c9d2c9;border-radius:6px}
+.size-tool .bk-actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+.size-tool .bk-btn{padding:10px 20px;font:inherit;font-weight:600;border-radius:6px;cursor:pointer;border:1px solid #4CAF50;background:#4CAF50;color:#fff}
+.size-tool .bk-btn:hover{background:#388E3C}
+.size-tool .bk-btn:disabled{opacity:.55;cursor:not-allowed}
+.size-tool .bk-btn:focus-visible,.size-tool .bk-drop input:focus-visible,.size-tool .bk-controls input:focus-visible{outline:3px solid #1b5e20;outline-offset:2px}
+.size-tool #status{margin:6px 0 12px;min-height:1.3em}
+.size-tool #downloadBtn{background:#4CAF50;border-radius:6px;font-weight:600;padding:10px 20px}
+.size-tool #downloadBtn:hover{background:#388E3C}
+@media (max-width:640px){.size-tool .ht-preview-row{grid-template-columns:1fr}}

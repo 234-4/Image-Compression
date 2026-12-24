@@ -36,6 +36,30 @@
     i.src = srcUrl;
   });
 
+  // Drag and drop an image onto the drop zone
+  const drop = $('sizeDrop');
+  if (drop) {
+    ['dragenter', 'dragover'].forEach((type) => drop.addEventListener(type, (e) => {
+      e.preventDefault();
+      drop.classList.add('is-drag');
+    }));
+    drop.addEventListener('dragleave', () => drop.classList.remove('is-drag'));
+    drop.addEventListener('drop', (e) => {
+      e.preventDefault();
+      drop.classList.remove('is-drag');
+      const files = e.dataTransfer && e.dataTransfer.files;
+      if (!files || !files.length) return;
+      try {
+        const dt = new DataTransfer();
+        dt.items.add(files[0]);
+        input.files = dt.files;
+        input.dispatchEvent(new Event('change', { bubbles: true }));
+      } catch (err) {
+        say('Drag and drop is not supported in this browser. Please use the file picker.');
+      }
+    });
+  }
+
   // JPG / WebP encoder (canvas, quality-based)
   function encode(scale, q, type, flat) {
     const c = document.createElement('canvas');
