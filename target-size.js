@@ -82,7 +82,7 @@
   }
   function pngEncode(px, colors) {
     const buf = UPNG.encode([px.data.buffer.slice(0)], px.w, px.h, colors);
-    return { blob: new Blob([buf], { type: 'image/png' }), w: px.w, h: px.h };
+    return { blob: new Blob([buf], { type: 'image/png' }), w: px.w, h: px.h, colors };
   }
 
   async function compressPng(target) {
@@ -149,6 +149,7 @@
             say('');
             let note = `Compressed to ${fmt(best.blob.size)} (${best.w} × ${best.h} px), under your ${kb} KB target. Saved as PNG.`;
             if (best.w < img.naturalWidth) note += ' Dimensions were reduced to reach the target.';
+            else if (best.colors === 256 && best.blob.size < target * 0.7) note += ' This is already the highest PNG quality this tool produces (256 colors), so it came out smaller than your target.';
             show(best.blob, note);
           }
         }
