@@ -349,7 +349,42 @@ body > header.site-header .nav-toggle { display:none; }
 .popular-tools { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .popular-tools a { color: #0033ff; text-decoration: none; font-weight: 600; }
 .popular-tools a:hover { text-decoration: underline; }
-    </style>
+
+/* ===== Homepage tool: same look as the bulk compressor ===== */
+.compressor-section.home-tool{max-width:900px;padding:24px 20px;border-radius:10px;box-shadow:0 0 12px rgba(0,0,0,.06);text-align:left}
+.home-tool h1#title{margin:0 0 8px;font-size:2rem;line-height:1.25;color:#333}
+.home-tool #description{margin:0 0 20px;color:#555;line-height:1.6}
+.home-tool #compressForm{display:block}
+.home-tool .bk-drop{border:2px dashed #b9c8b9;border-radius:10px;padding:22px;text-align:center;background:#f9fbf9;margin-bottom:18px}
+.home-tool .bk-drop.is-drag{border-color:#4CAF50;background:#f1f8f1}
+.home-tool .bk-drop p{margin:8px 0 0;color:#666;font-size:.95rem}
+.home-tool .bk-drop #imageInput{border:0;padding:6px 0;max-width:100%}
+.home-tool .ht-preview-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;margin-bottom:14px}
+.home-tool #previewContainer{margin:0}
+.home-tool .image-specs{margin:0}
+.home-tool .image-specs h2{font-size:1.1rem;margin:0 0 6px}
+.home-tool .specs-grid{grid-template-columns:1fr}
+.home-tool .resize-box{margin:0 0 14px}
+.home-tool #resizeFields:not([hidden]){display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 22px;margin-top:12px}
+.home-tool #resizeFields .resize-row{margin-top:0}
+.home-tool #resizeFields .resize-lock{margin:0 0 6px}
+.home-tool #resizeFields .resize-presets{margin:0 0 4px}
+.home-tool #resizeFields .resize-note{flex-basis:100%;margin:0}
+.home-tool .bk-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-bottom:14px}
+.home-tool .bk-controls label{font-weight:600}
+.home-tool #compressionRange{width:auto;flex:1 1 220px;min-width:160px}
+.home-tool .bk-actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+.home-tool .bk-btn{padding:10px 20px;font:inherit;font-weight:600;border-radius:6px;cursor:pointer;border:1px solid #4CAF50;background:#4CAF50;color:#fff}
+.home-tool .bk-btn:hover{background:#388E3C}
+.home-tool .bk-btn:disabled{opacity:.55;cursor:not-allowed}
+.home-tool .bk-btn--ghost{background:#fff;color:#2e7d32}
+.home-tool .bk-btn--ghost:hover{background:#f1f8f1}
+.home-tool .bk-btn:focus-visible,.home-tool .bk-drop input:focus-visible{outline:3px solid #1b5e20;outline-offset:2px}
+.home-tool #status{margin:6px 0 12px;color:#444;min-height:1.3em}
+.home-tool #downloadBtn{background:#4CAF50;border-radius:6px;font-weight:600;padding:10px 20px}
+.home-tool #downloadBtn:hover{background:#388E3C}
+@media (max-width:640px){.home-tool .ht-preview-row{grid-template-columns:1fr}}
+</style>
     
 </head>
 <body>
@@ -373,13 +408,17 @@ body > header.site-header .nav-toggle { display:none; }
 </header>
     <main>
        
-         <section class="compressor-section">
+         <section class="compressor-section home-tool">
     <h1 id="title">Free Online Image Compressor</h1>
     <p id="description">Reduce your image size instantly while maintaining quality. Choose a quality level and optimize your images for web, email or social media. Everything runs in your browser; nothing is uploaded.</p>
  
     <form id="compressForm">
-      <label for="imageInput">Choose an image to compress (JPG, PNG or WebP):</label>
-      <input type="file" id="imageInput" accept="image/jpeg,image/png,image/webp" required>
+      <div class="bk-drop" id="homeDrop">
+        <label for="imageInput"><strong>Choose an image to compress</strong> (JPG, PNG or WebP):</label><br>
+        <input type="file" id="imageInput" accept="image/jpeg,image/png,image/webp" required>
+        <p>or drag and drop an image here</p>
+      </div>
+      <div class="ht-preview-row">
       <div id="previewContainer">
         <img id="imagePreview" alt="Preview of the selected image" style="display:none">
       </div>
@@ -391,6 +430,7 @@ body > header.site-header .nav-toggle { display:none; }
           <div class="spec-item"><span class="spec-label">File Size:</span> <span class="spec-value" id="originalSize">-</span></div>
           <div class="spec-item"><span class="spec-label">Format:</span> <span class="spec-value" id="originalFormat">-</span></div>
         </div>
+      </div>
       </div>
  <div class="resize-box">
   <label class="resize-toggle"><input type="checkbox" id="resizeToggle"> Resize the image in pixels before compressing (optional)</label>
@@ -415,10 +455,14 @@ body > header.site-header .nav-toggle { display:none; }
     <p id="resizeNote" class="resize-note" role="status" aria-live="polite"></p>
   </div>
 </div>
-      <label for="compressionRange">Quality: <span id="compressionValue">70</span>%</label>
-      <input type="range" id="compressionRange" min="10" max="100" value="70">
-      <button type="submit" id="compressBtn">Compress</button>
-        <button type="button" id="resetBtn">Reset</button>
+      <div class="bk-controls">
+        <label for="compressionRange">Quality: <span id="compressionValue">70</span>%</label>
+        <input type="range" id="compressionRange" min="10" max="100" value="70">
+      </div>
+      <div class="bk-actions">
+        <button type="submit" id="compressBtn" class="bk-btn">Compress</button>
+        <button type="button" id="resetBtn" class="bk-btn bk-btn--ghost">Reset</button>
+      </div>
       <p id="status" role="status" aria-live="polite"></p>
     </form>
  
