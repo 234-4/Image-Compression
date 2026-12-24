@@ -160,7 +160,7 @@
         if (!r.blob) break;
         if (r.blob.size > target) { scale *= 0.85; continue; }
         best = r;
-        let lo = 0.4, hi = 0.95;
+        let lo = 0.4, hi = 1; // search up to maximum quality, so the result uses the size you allow
         for (let k = 0; k < 7; k++) {
           const mid = (lo + hi) / 2;
           const t = await encode(scale, mid, type, flat);
@@ -173,6 +173,7 @@
         let note = `Compressed to ${fmt(best.blob.size)} (${best.w} × ${best.h} px), under your ${kb} KB target.`;
         if (best.w < img.naturalWidth) note += ' Dimensions were reduced to reach the target.';
         if (flat) note += ' Transparency was replaced with white.';
+        if (best.blob.size < target * 0.7 && best.w === img.naturalWidth) note += ' This is already close to the best quality possible for this image, so it came out smaller than your target.';
         show(best.blob, note);
       }
     } catch (err) { say('Compression failed. Try a smaller image.'); }
