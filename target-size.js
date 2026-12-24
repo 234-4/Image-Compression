@@ -87,7 +87,6 @@
 
   async function compressPng(target) {
     // Try 16 colors first at each size; if even that is too big, shrink the image and retry.
-    const steps = [256, 128, 64, 32];
     let scale = 1;
     for (let n = 0; n < 14; n++) {
       say(scale === 1 ? 'Compressing PNG…' : `Compressing PNG (resizing to ${Math.round(scale * 100)}%)…`);
@@ -95,13 +94,20 @@
       const px = pngPixels(scale);
       const smallest = pngEncode(px, 16);
       if (smallest.blob.size <= target) {
-        // It fits. Now find the highest color count that still fits.
-        for (const colors of steps) {
+        // 16 colors fits. Find the highest color count (up to 256) that still fits.
+        say('Finding the best quality for your size…');
+        await pause();
+        const top = pngEncode(px, 256);
+        if (top.blob.size <= target) return top;
+        let best = smallest, lo = 16, hi = 256;
+        for (let k = 0; k < 6 && hi - lo > 2; k++) {
+          const mid = Math.round(Math.sqrt(lo * hi));
+          if (mid <= lo || mid >= hi) break;
           await pause();
-          const r = pngEncode(px, colors);
-          if (r.blob.size <= target) return r;
+          const r = pngEncode(px, mid);
+          if (r.blob.size <= target) { best = r; lo = mid; } else { hi = mid; }
         }
-        return smallest;
+        return best;
       }
       scale *= 0.85;
     }
